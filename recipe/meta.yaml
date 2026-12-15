@@ -3,7 +3,7 @@
 
 package:
   name: r-aqp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 67c429b31df9f85b6ed336647e632b75a34a486f457cecaee727fe5482892b1b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
